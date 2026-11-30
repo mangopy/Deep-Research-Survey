@@ -117,6 +117,7 @@ To get started with Deep Research, we recommend the representative and often sem
 | COLM 2025          | 12 Mar 2025 | Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning | https://arxiv.org/abs/2503.09516 |
 | EMNLP 2025         | 22 May 2025 | Search Wisely: Mitigating Sub-optimal Agentic Searches By Reducing Uncertainty | https://arxiv.org/abs/2505.17281 |
 | EMNLP 2025         | 21 May 2025 | StepSearch: Igniting LLMs Search Ability via Step-Wise Proximal Policy Optimization | https://arxiv.org/abs/2505.15107 |
+| EACL 2026          | 9 Jan 2026  | Over-Searching in Search-Augmented Large Language Models     | https://arxiv.org/abs/2601.05503 |
 
 ### Information Filtering
 | Venue | Date | Paper Title | URL |
